@@ -19,4 +19,5 @@ El objetivo es:
 - Walking CMS: Enumeración web → identificación y explotación de una vulnerabilidad en un CMS → obtención de acceso al servidor → escalada de privilegios hasta root.
 - Winterfell: Enumeración web y SMB → escalada de privilegios mediante movimiento entre usuarios.
 - Database: bypass de login con inyección SQL, enumeración SMB o fuerza bruta de SSH, pivoting entre users y/o escalada de privilegios abusando de Java.
+- Ofuskeit: Enumeración web → exposición de token en JavaScript → explotación de API para obtener contraseña → SSH como admin → escalada a balulito mediante sudo con man → root mediante reutilización de contraseña (Information Disclosure, API POST/JSON, SSH, Sudo Abuse, GTFOBins y Password Reuse)
   
