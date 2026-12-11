@@ -112,13 +112,13 @@ app.listen(PORT, () => {
 });
 ```
 
-Parece una filtración de datos en una mala configuración de la web en producción. Sube tokens privados.
+Parece una filtración de datos en una mala configuración de la web en producción. Sube tokens privados. Esto se llama **Information Disclosure** (exposición de información sensible): el token de autenticación está hardcodeado en un archivo JavaScript accesible públicamente, permitiendo obtener una contraseña mediante la API.
 
 Tenemos un token. Tenemos que hacer una petición POST al puerto 3000 utilizando el token.
 
 Si hacemos un GET a la url en el puerto 3000 nos devuelve: Cannot GET /. Es decir, solo acepta POST.
 
-Queremos identificar de que servicio se trata. Podemos usar netcat y scrips personalizados de nmap:
+Queremos identificar de que servicio se trata. Podemos usar netcat y scripts personalizados de nmap:
 ```bash
 sudo nmap -sV --version-all -p3000 172.17.0.2
 nc -nv 172.17.0.2 3000
