@@ -30,7 +30,7 @@ Antes de nada para saber a que tipo de máquina nos enfrentamos lanzamos una tra
 
 Vemos un TTL de 64, por lo que sabemos que es una máquina Linux.
 
-Lanzamos nmap para hacer un reconocimiento de la máquina. Escaneo con SYN-SCAN y con 5000 paquetes por segunod para que vaya más rápido. No aplicamos resolución DNS ni protocolo ICMP (ping).
+Lanzamos nmap para hacer un reconocimiento de la máquina. Escaneo con TCP Port SYN-SCAN y con 5000 paquetes por segundo para que vaya más rápido. No aplicamos resolución DNS ni protocolo ICMP (ping).
 
 ```bash
 nmap -sS -p- --min-rate 5000 --open -Pn -n 172.17.0.2 -vvv
